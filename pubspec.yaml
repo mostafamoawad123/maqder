@@ -1,0 +1,42 @@
+name: maqder
+description: "معاً نقدر: تطبيق عربي لتعلم المهارات الحياتية اليومية."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Material widgets, shipped as a package since Flutter 3.50.
+  material_ui: ^1.14.0
+
+  # Keeps the name, email, photo, points and notifications on the device.
+  shared_preferences: ^2.5.6
+
+  # Lets the person choose a profile photo from the phone.
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-400.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-700.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-900.ttf
+          weight: 900
